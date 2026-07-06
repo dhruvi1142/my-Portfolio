@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ================= SEO META ================= -->
+  <title>Dhruvi Bhanderi — Advanced CCC Portfolio</title>
+  <meta name="description" content="Dhruvi Bhanderi — Advanced CCC student portfolio showcasing computer fundamentals, Excel, PowerPoint, cyber security, AI and web design skills through real projects and certificates." />
+  <meta name="keywords" content="Dhruvi Bhanderi, Advanced CCC, portfolio, Excel, PowerPoint, computer course, student portfolio" />
+  <meta name="author" content="Dhruvi Bhanderi" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#4F7A65" />
+  <link rel="canonical" href="https://example.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Dhruvi Bhanderi — Advanced CCC Portfolio" />
+  <meta property="og:description" content="A premium Advanced CCC student portfolio — skills, projects, certificates and journey." />
+  <meta property="og:image" content="assets/images/og-cover.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dhruvi Bhanderi — Advanced CCC Portfolio" />
+  <meta name="twitter:description" content="A premium Advanced CCC student portfolio — skills, projects, certificates and journey." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Structured Data (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Dhruvi Bhanderi",
+    "jobTitle": "Advanced CCC Student",
+    "url": "https://example.com/",
+    "nationality": "India",
+    "knowsAbout": ["MS Word", "MS Excel", "MS PowerPoint", "MS Access", "Internet", "Cyber Security", "HTML", "CSS", "JavaScript"]
+  }
+  </script>
+
+  <!-- ================= FONTS ================= -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- ================= STYLES ================= -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-loading">
+
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ============================================================
+       SECTION 01 — PREMIUM LOADER
+  ============================================================= -->
+  <div id="loader" class="loader" role="status" aria-live="polite" aria-label="Loading portfolio">
+    <div class="loader__glow"></div>
+    <svg class="loader__ring" width="120" height="120" viewBox="0 0 120 120" aria-hidden="true">
+      <circle class="loader__ring-track" cx="60" cy="60" r="52" />
+      <circle class="loader__ring-progress" cx="60" cy="60" r="52" />
+    </svg>
+    <div class="loader__mark">
+      <span class="loader__initial">DB</span>
+    </div>
+    <p class="loader__text">Crafting the experience<span class="loader__dots"><span>.</span><span>.</span><span>.</span></span></p>
+    <p class="loader__percent" id="loaderPercent">0%</p>
+  </div>
+
+  <!-- ============================================================
+       SECTION 02 — WELCOME SCREEN (first visit only)
+  ============================================================= -->
+  <div id="welcomeScreen" class="welcome" hidden>
+    <div class="welcome__backdrop"></div>
+    <svg class="welcome__branch welcome__branch--left" viewBox="0 0 200 400" aria-hidden="true">
+      <path class="draw-path" d="M10 400 C 20 300, 60 280, 50 220 C 40 160, 90 150, 80 90 C 72 45, 110 30, 105 5" />
+      <path class="draw-path draw-path--delay1" d="M50 220 C 70 210, 95 195, 100 165" />
+      <path class="draw-path draw-path--delay2" d="M80 90 C 100 85, 115 70, 118 50" />
+    </svg>
+    <div class="welcome__content">
+      <p class="welcome__eyebrow">Welcome</p>
+      <h1 class="welcome__title">Dhruvi Bhanderi</h1>
+      <p class="welcome__subtitle">Advanced CCC Portfolio</p>
+      <button class="btn btn--primary welcome__continue" id="welcomeContinue" type="button">
+        <span>Enter Portfolio</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+    <svg class="welcome__branch welcome__branch--right" viewBox="0 0 200 400" aria-hidden="true">
+      <path class="draw-path" d="M190 0 C 180 100, 140 120, 150 180 C 160 240, 110 250, 120 310 C 128 355, 90 370, 95 400" />
+      <path class="draw-path draw-path--delay1" d="M150 180 C 130 190, 105 205, 100 235" />
+    </svg>
+  </div>
+
+  <!-- ============================================================
+       SECTION 03 — NAVIGATION
+  ============================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__progress" id="scrollProgress"></div>
+    <div class="navbar__inner container">
+      <a href="#hero" class="navbar__logo" aria-label="Dhruvi Bhanderi — home">
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+          <circle cx="18" cy="18" r="17" class="logo-ring" />
+          <text x="18" y="23" text-anchor="middle" class="logo-text">DB</text>
+        </svg>
+        <span class="navbar__logo-text">Dhruvi<em>.</em></span>
+      </a>
+
+      <nav class="navbar__links" id="navLinks" aria-label="Primary">
+        <a href="#about" class="navbar__link"><span>About</span></a>
+        <a href="#skills" class="navbar__link"><span>Skills</span></a>
+        <a href="#ccc" class="navbar__link"><span>Advanced CCC</span></a>
+        <a href="#projects" class="navbar__link"><span>Projects</span></a>
+        <a href="#certificates" class="navbar__link"><span>Certificates</span></a>
+        <a href="#contact" class="navbar__link"><span>Contact</span></a>
+      </nav>
+
+      <div class="navbar__actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.4M12 19.1v2.4M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </button>
+        <a href="assets/resume/Dhruvi_Bhanderi_Resume.pdf" class="btn btn--outline navbar__resume" download>
+          <span>Resume</span>
+        </a>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         SECTION 04 — HERO
+    ============================================================= -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__blob hero__blob--1"></div>
+        <div class="hero__blob hero__blob--2"></div>
+        <div class="hero__blob hero__blob--3"></div>
+        <div class="hero__blob hero__blob--4"></div>
+        <div class="hero__glow"></div>
+        <div class="hero__dots"></div>
+        <svg class="hero__branch" viewBox="0 0 500 700" aria-hidden="true">
+          <path class="draw-path draw-path--slow" d="M480 20 C 380 90, 420 180, 340 240 C 260 300, 300 380, 220 430 C 150 470, 170 550, 100 600 C 60 630, 70 670, 30 690" />
+          <path class="draw-path draw-path--slow draw-path--delay1" d="M340 240 C 300 260, 260 270, 240 300" />
+          <path class="draw-path draw-path--slow draw-path--delay2" d="M220 430 C 190 445, 155 450, 140 480" />
+          <path class="draw-path draw-path--slow draw-path--delay3" d="M100 600 C 130 590, 155 570, 165 545" />
+        </svg>
+        <svg class="hero__branch hero__branch--secondary" viewBox="0 0 500 700" aria-hidden="true">
+          <path class="draw-path draw-path--slow" d="M20 40 C 100 110, 70 190, 140 250 C 210 305, 180 380, 250 425" />
+          <path class="draw-path draw-path--slow draw-path--delay1" d="M140 250 C 175 265, 210 270, 230 295" />
+          <path class="draw-path draw-path--slow draw-path--delay2" d="M250 425 C 280 435, 310 432, 330 455" />
+        </svg>
+        <span class="hero__ring hero__ring--1"></span>
+        <span class="hero__ring hero__ring--2"></span>
+        <span class="hero__ring hero__ring--3"></span>
+        <span class="hero__leaf hero__leaf--1"></span>
+        <span class="hero__leaf hero__leaf--2"></span>
+        <span class="hero__leaf hero__leaf--3"></span>
+        <span class="hero__leaf hero__leaf--4"></span>
+        <span class="hero__leaf hero__leaf--5"></span>
+        <span class="hero__sparkle hero__sparkle--1"></span>
+        <span class="hero__sparkle hero__sparkle--2"></span>
+        <span class="hero__sparkle hero__sparkle--3"></span>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="hero__eyebrow reveal">Advanced CCC Student · India</p>
+          <h1 class="hero__title reveal">
+            <span class="hero__title-line">Hi, I'm</span>
+            <span class="hero__title-name gradient-text">Dhruvi Bhanderi</span>
+          </h1>
+          <p class="hero__role reveal">
+            <span id="typedRole">Computer Applications Learner</span><span class="hero__cursor" aria-hidden="true">|</span>
+          </p>
+          <p class="hero__desc reveal">
+            I turn practical computer skills — Excel, PowerPoint, cyber security and AI —
+            into real, usable work. This portfolio is where that learning becomes visible.
+          </p>
+          <div class="hero__cta reveal">
+            <a href="#projects" class="btn btn--primary">
+              <span>View My Work</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#contact" class="btn btn--outline">
+              <span>Let's Connect</span>
+            </a>
+          </div>
+          <div class="hero__social reveal" aria-label="Social links">
+            <a href="https://www.linkedin.com/in/dhruvi-bhanderi-082822414/" class="social-icon" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5.001 2.5 2.5 0 0 1 0-5.001ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21h-4V9Z" fill="currentColor"/></svg></a>
+            <a href="https://github.com/dhruvi1142/my-Portfolio" class="social-icon" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.1.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.93 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.9-1.3 2.75-1.02 2.75-1.02.55 1.37.2 2.4.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.83-2.34 4.68-4.57 4.92.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" fill="currentColor"/></svg></a>
+            <a href="https://wa.me/919327454176" class="social-icon" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M17.6 6.3A8.5 8.5 0 0 0 4.3 16.4L3 21l4.7-1.2a8.5 8.5 0 0 0 12.1-7.3 8.4 8.4 0 0 0-2.2-6.2Zm-5.6 13a7 7 0 0 1-3.6-1l-.26-.15-2.7.7.72-2.6-.17-.27a7 7 0 1 1 6.01 3.32Zm3.8-5.2c-.2-.1-1.2-.6-1.4-.67-.19-.07-.33-.1-.46.1-.14.2-.53.66-.65.8-.12.14-.24.15-.44.05-.2-.1-.86-.32-1.63-1-.6-.55-1-1.22-1.13-1.42-.12-.2-.01-.32.09-.42.1-.1.2-.24.3-.36.1-.12.13-.2.2-.34.07-.14.03-.27-.02-.37-.05-.1-.46-1.1-.63-1.5-.16-.4-.33-.34-.46-.35h-.4c-.13 0-.35.05-.53.25-.19.2-.7.68-.7 1.66s.72 1.93.82 2.06c.1.14 1.4 2.15 3.42 3 .48.21.85.33 1.14.42.48.15.92.13 1.26.08.39-.06 1.2-.49 1.37-.96.17-.47.17-.87.12-.96-.05-.09-.18-.14-.38-.24Z" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero__ring-wrap">
+            <svg class="hero__ring" viewBox="0 0 320 320" aria-hidden="true">
+              <circle cx="160" cy="160" r="150" class="hero__ring-track" />
+              <circle cx="160" cy="160" r="150" class="hero__ring-spin" />
+            </svg>
+            <div class="hero__photo">
+              <div class="hero__photo-frame">DB</div>
+            </div>
+            <span class="hero__badge hero__badge--1">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 2 4 6v6c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10V6l-8-4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              Advanced CCC
+            </span>
+            <span class="hero__badge hero__badge--2">AI · Excel · PPT</span>
+          </div>
+
+          <div class="hero__floating-cards">
+            <div class="glass-card hero__stat-card">
+              <span class="hero__stat-num" data-count="12">0</span>
+              <span class="hero__stat-label">Projects Built</span>
+            </div>
+            <div class="glass-card hero__stat-card hero__stat-card--alt">
+              <span class="hero__stat-num" data-count="8">0</span>
+              <span class="hero__stat-label">Certificates</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Scroll to about section">
+        <span class="hero__scroll-mouse"><span class="hero__scroll-dot"></span></span>
+        <span class="hero__scroll-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         SECTION 05 — ABOUT (editorial layout)
+    ============================================================= -->
+    <section class="about" id="about">
+      <svg class="section-divider section-divider--top" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,40 C 240,100 480,0 720,30 C 960,60 1200,10 1440,50 L1440,0 L0,0 Z" class="divider-fill"/>
+      </svg>
+
+      <div class="container about__inner">
+        <div class="about__media reveal">
+          <div class="about__image-wrap">
+            <div class="about__image">Editorial Photo</div>
+            <svg class="about__leaf-deco" viewBox="0 0 120 200" aria-hidden="true">
+              <path class="draw-path" d="M60 200 C 40 160 70 140 55 100 C 42 65 75 40 65 0" />
+            </svg>
+          </div>
+          <div class="glass-card about__badge-card">
+            <strong>2+ Years</strong>
+            <span>Learning Computer Applications</span>
+          </div>
+        </div>
+
+        <div class="about__content">
+          <p class="eyebrow reveal">About Me</p>
+          <h2 class="section-title reveal">Curious about technology, <span class="gradient-text">committed to craft.</span></h2>
+          <p class="about__lead reveal">
+            I'm Dhruvi Bhanderi, an Advanced CCC student exploring how computer applications,
+            digital productivity and modern AI tools can make everyday work faster and better.
+          </p>
+          <p class="about__text reveal">
+            I enjoy learning practical computer skills that improve efficiency, problem‑solving
+            and creativity — from spreadsheets that make sense of messy data to presentations
+            that communicate clearly. My goal is to keep building on this foundation and grow
+            into a capable IT professional.
+          </p>
+
+          <div class="about__grid reveal">
+            <div class="glass-card about__mini-card">
+              <span class="about__mini-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2 3 7l9 5 9-5-9-5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M3 12l9 5 9-5M3 17l9 5 9-5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              </span>
+              <h3>Mission</h3>
+              <p>Learn continuously, build practical skills and create real‑world projects.</p>
+            </div>
+            <div class="glass-card about__mini-card">
+              <span class="about__mini-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/></svg>
+              </span>
+              <h3>Vision</h3>
+              <p>Become a professional IT expert who creates premium digital products.</p>
+            </div>
+            <div class="glass-card about__mini-card">
+              <span class="about__mini-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 19V5a1 1 0 0 1 1-1h9l6 6v9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 4v5h5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              </span>
+              <h3>Career Goal</h3>
+              <p>Build a strong IT career rooted in real, demonstrable computer skills.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 06 — EDUCATION (premium timeline)
+    ============================================================= -->
+    <section class="education" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Journey</p>
+          <h2 class="section-title">Education & <span class="gradient-text">Learning Timeline</span></h2>
+          <p class="section-sub">A steady, sequential path from computer fundamentals to advanced digital skills.</p>
+        </div>
+
+        <ol class="timeline" id="educationTimeline">
+          <li class="timeline__item reveal">
+            <span class="timeline__marker"></span>
+            <div class="glass-card timeline__card">
+              <span class="timeline__year">Year 1</span>
+              <h3>Computer Fundamentals & Windows</h3>
+              <p>Built a foundation in hardware, software, operating systems and everyday file management.</p>
+              <span class="badge badge--done">Completed</span>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__marker"></span>
+            <div class="glass-card timeline__card">
+              <span class="timeline__year">Year 1</span>
+              <h3>Internet, Email & Cyber Security</h3>
+              <p>Learned safe browsing, professional email etiquette and practical security habits.</p>
+              <span class="badge badge--done">Completed</span>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__marker"></span>
+            <div class="glass-card timeline__card">
+              <span class="timeline__year">Year 2</span>
+              <h3>Advanced Excel & PowerPoint</h3>
+              <p>Practiced formulas, dashboards, charts and presentation design for real scenarios.</p>
+              <span class="badge badge--done">Completed</span>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__marker"></span>
+            <div class="glass-card timeline__card">
+              <span class="timeline__year">Year 2</span>
+              <h3>Cloud Computing & Artificial Intelligence</h3>
+              <p>Explored cloud storage, collaboration tools and prompt engineering with AI systems.</p>
+              <span class="badge badge--progress">In Progress</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 07 — STATISTICS
+    ============================================================= -->
+    <section class="stats" id="statistics">
+      <div class="stats__bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="stats__grid">
+          <div class="glass-card stat-card reveal">
+            <span class="stat-card__icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 19V5a1 1 0 0 1 1-1h9l6 6v9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="stat-card__num" data-count="140">0</span>
+            <span class="stat-card__plus">+</span>
+            <span class="stat-card__label">Practice Hours</span>
+          </div>
+          <div class="glass-card stat-card reveal">
+            <span class="stat-card__icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </span>
+            <span class="stat-card__num" data-count="12">0</span>
+            <span class="stat-card__label">Projects Completed</span>
+          </div>
+          <div class="glass-card stat-card reveal">
+            <span class="stat-card__icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 2 4 6v6c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10V6l-8-4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="stat-card__num" data-count="8">0</span>
+            <span class="stat-card__label">Certificates Earned</span>
+          </div>
+          <div class="glass-card stat-card reveal">
+            <span class="stat-card__icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <span class="stat-card__num" data-count="25">0</span>
+            <span class="stat-card__label">Assignments Solved</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 08 — ADVANCED CCC SUITE
+         (Roadmap + tabbed modules: Word / Excel / PowerPoint / Access / Internet)
+    ============================================================= -->
+    <section class="ccc" id="ccc">
+      <svg class="section-divider section-divider--top" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,50 C 240,0 480,90 720,60 C 960,30 1200,80 1440,40 L1440,0 L0,0 Z" class="divider-fill divider-fill--alt"/>
+      </svg>
+
+      <div class="container">
+        <div class="ccc__banner">
+          <div class="ccc__banner-text">
+            <p class="eyebrow reveal">Advanced CCC</p>
+            <h2 class="section-title reveal">A complete learning roadmap, <span class="gradient-text">module by module.</span></h2>
+            <p class="section-sub reveal">
+              Advanced CCC builds practical, job‑ready computer skills across Word, Excel, PowerPoint,
+              Access and the Internet — each module practiced through real, hands‑on work.
+            </p>
+          </div>
+          <svg class="ccc__banner-svg reveal" viewBox="0 0 220 220" aria-hidden="true">
+            <circle cx="110" cy="110" r="96" class="ccc__ring-track" />
+            <circle cx="110" cy="110" r="96" class="ccc__ring-fill" />
+            <text x="110" y="104" text-anchor="middle" class="ccc__ring-num">78%</text>
+            <text x="110" y="126" text-anchor="middle" class="ccc__ring-label">Course Progress</text>
+          </svg>
+        </div>
+
+        <!-- Learning roadmap — interactive progress cards -->
+        <div class="roadmap">
+          <div class="glass-card roadmap__card reveal">
+            <span class="roadmap__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 19V5a1 1 0 0 1 1-1h9l6 6v9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+            <h3>MS Word</h3>
+            <p>Formatting, tables, mail merge & page layout</p>
+            <div class="roadmap__progress"><span style="width:90%"></span></div>
+            <span class="badge badge--done">Completed</span>
+          </div>
+          <div class="glass-card roadmap__card reveal">
+            <span class="roadmap__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <h3>MS Excel</h3>
+            <p>Formulas, dashboards, charts & data tools</p>
+            <div class="roadmap__progress"><span style="width:85%"></span></div>
+            <span class="badge badge--done">Completed</span>
+          </div>
+          <div class="glass-card roadmap__card reveal">
+            <span class="roadmap__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+            <h3>PowerPoint</h3>
+            <p>Slides, animation, transitions & design</p>
+            <div class="roadmap__progress"><span style="width:80%"></span></div>
+            <span class="badge badge--done">Completed</span>
+          </div>
+          <div class="glass-card roadmap__card reveal">
+            <span class="roadmap__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><ellipse cx="12" cy="6" rx="8" ry="3" stroke="currentColor" stroke-width="1.6"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6" stroke="currentColor" stroke-width="1.6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" stroke="currentColor" stroke-width="1.6"/></svg></span>
+            <h3>MS Access</h3>
+            <p>Tables, queries, forms & relationships</p>
+            <div class="roadmap__progress"><span style="width:55%"></span></div>
+            <span class="badge badge--progress">In Progress</span>
+          </div>
+          <div class="glass-card roadmap__card reveal">
+            <span class="roadmap__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.5 2.7 4 6 4 9s-1.5 6.3-4 9c-2.5-2.7-4-6-4-9s1.5-6.3 4-9Z" stroke="currentColor" stroke-width="1.6"/></svg></span>
+            <h3>Internet</h3>
+            <p>Browsing, email, cloud storage & safety</p>
+            <div class="roadmap__progress"><span style="width:95%"></span></div>
+            <span class="badge badge--done">Completed</span>
+          </div>
+        </div>
+
+        <!-- Tabbed module deep-dive -->
+        <div class="ccc-tabs reveal">
+          <div class="ccc-tabs__nav" role="tablist" aria-label="Advanced CCC modules">
+            <button class="ccc-tabs__btn is-active" role="tab" aria-selected="true" aria-controls="panel-word" id="tab-word" data-tab="word" type="button">Word</button>
+            <button class="ccc-tabs__btn" role="tab" aria-selected="false" aria-controls="panel-excel" id="tab-excel" data-tab="excel" type="button">Excel</button>
+            <button class="ccc-tabs__btn" role="tab" aria-selected="false" aria-controls="panel-ppt" id="tab-ppt" data-tab="ppt" type="button">PowerPoint</button>
+            <button class="ccc-tabs__btn" role="tab" aria-selected="false" aria-controls="panel-access" id="tab-access" data-tab="access" type="button">Access</button>
+            <button class="ccc-tabs__btn" role="tab" aria-selected="false" aria-controls="panel-internet" id="tab-internet" data-tab="internet" type="button">Internet</button>
+            <span class="ccc-tabs__indicator" id="tabsIndicator" aria-hidden="true"></span>
+          </div>
+
+          <!-- WORD PANEL -->
+          <div class="ccc-tabs__panel is-active" id="panel-word" role="tabpanel" aria-labelledby="tab-word">
+            <div class="feature-grid">
+              <div class="glass-card feature-card"><span class="feature-card__icon">Aa</span><h4>Text Formatting</h4><p>Fonts, styles, colors & paragraph spacing.</p></div>
+              <div class="glass-card feature-card"><span class="feature-card__icon">▦</span><h4>Tables</h4><p>Structured rows & columns for organized data.</p></div>
+              <div class="glass-card feature-card"><span class="feature-card__icon">✉</span><h4>Mail Merge</h4><p>Personalized letters generated from data sources.</p></div>
+              <div class="glass-card feature-card"><span class="feature-card__icon">▭</span><h4>Page Layout</h4><p>Margins, orientation & multi‑column design.</p></div>
+              <div class="glass-card feature-card"><span class="feature-card__icon">≡</span><h4>Headers & Footers</h4><p>Consistent page numbering & document branding.</p></div>
+              <div class="glass-card feature-card"><span class="feature-card__icon">◈</span><h4>SmartArt</h4><p>Visual diagrams that explain ideas quickly.</p></div>
+              <div class="glass-card feature-card"><span class="feature-card__icon">◆</span><h4>Shapes</h4><p>Callouts, arrows & shapes for visual emphasis.</p></div>
+              <div class="glass-card feature-card feature-card--accent"><span class="feature-card__icon">📄</span><h4>Word Projects</h4><p>Resumes, formatted letters & a styled newsletter.</p></div>
+            </div>
+          </div>
+
+          <!-- EXCEL PANEL — premium dashboard -->
+          <div class="ccc-tabs__panel" id="panel-excel" role="tabpanel" aria-labelledby="tab-excel" hidden>
+            <div class="excel-dash">
+              <div class="excel-dash__formulas">
+                <h4 class="excel-dash__group-title">Basic Formulas</h4>
+                <div class="formula-row">
+                  <span class="formula-chip">SUM()</span>
+                  <span class="formula-chip">AVERAGE()</span>
+                  <span class="formula-chip">COUNT()</span>
+                  <span class="formula-chip">COUNTA()</span>
+                </div>
+                <h4 class="excel-dash__group-title">Advanced Formulas</h4>
+                <div class="formula-row">
+                  <span class="formula-chip formula-chip--accent">IF()</span>
+                  <span class="formula-chip formula-chip--accent">AND()</span>
+                  <span class="formula-chip formula-chip--accent">OR()</span>
+                  <span class="formula-chip formula-chip--accent">NOT()</span>
+                  <span class="formula-chip formula-chip--accent">ROUND()</span>
+                  <span class="formula-chip formula-chip--accent">LEFT()</span>
+                  <span class="formula-chip formula-chip--accent">RIGHT()</span>
+                </div>
+              </div>
+
+              <div class="excel-dash__grid">
+                <div class="glass-card excel-card">
+                  <div class="excel-card__head">
+                    <span class="excel-card__badge">Chart</span>
+                    <h4>Sales Overview</h4>
+                  </div>
+                  <div class="mini-chart" aria-hidden="true">
+                    <span style="--h:40%"></span><span style="--h:65%"></span><span style="--h:50%"></span>
+                    <span style="--h:80%"></span><span style="--h:60%"></span><span style="--h:95%"></span>
+                  </div>
+                </div>
+
+                <div class="glass-card excel-card">
+                  <div class="excel-card__head">
+                    <span class="excel-card__badge excel-card__badge--gold">Project</span>
+                    <h4>Salary Calculator</h4>
+                  </div>
+                  <table class="mini-sheet">
+                    <thead><tr><th>Name</th><th>Basic</th><th>Net</th></tr></thead>
+                    <tbody>
+                      <tr><td>Riya</td><td>18,000</td><td>21,400</td></tr>
+                      <tr><td>Aman</td><td>22,000</td><td>26,180</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <div class="glass-card excel-card">
+                  <div class="excel-card__head">
+                    <span class="excel-card__badge excel-card__badge--gold">Project</span>
+                    <h4>Attendance Sheet</h4>
+                  </div>
+                  <table class="mini-sheet">
+                    <thead><tr><th>Student</th><th>Present</th><th>%</th></tr></thead>
+                    <tbody>
+                      <tr><td>Kavya</td><td>24/26</td><td>92%</td></tr>
+                      <tr><td>Meet</td><td>21/26</td><td>81%</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <div class="glass-card excel-card">
+                  <div class="excel-card__head">
+                    <span class="excel-card__badge excel-card__badge--gold">Project</span>
+                    <h4>Student Marksheet</h4>
+                  </div>
+                  <table class="mini-sheet">
+                    <thead><tr><th>Subject</th><th>Marks</th><th>Grade</th></tr></thead>
+                    <tbody>
+                      <tr><td>Computer</td><td>92</td><td>A+</td></tr>
+                      <tr><td>English</td><td>84</td><td>A</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POWERPOINT PANEL -->
+          <div class="ccc-tabs__panel" id="panel-ppt" role="tabpanel" aria-labelledby="tab-ppt" hidden>
+            <div class="ppt-layout">
+              <div class="ppt-mock" aria-hidden="true">
+                <div class="ppt-mock__slide ppt-mock__slide--1">
+                  <span class="ppt-mock__bar"></span><span class="ppt-mock__bar ppt-mock__bar--sm"></span>
+                </div>
+                <div class="ppt-mock__slide ppt-mock__slide--2">
+                  <span class="ppt-mock__bar"></span><span class="ppt-mock__bar ppt-mock__bar--sm"></span>
+                </div>
+                <div class="ppt-mock__slide ppt-mock__slide--3">
+                  <span class="ppt-mock__bar"></span><span class="ppt-mock__bar ppt-mock__bar--sm"></span>
+                </div>
+              </div>
+              <div class="feature-grid feature-grid--compact">
+                <div class="glass-card feature-card"><span class="feature-card__icon">▶</span><h4>Animations</h4><p>Entrance & emphasis effects on slide objects.</p></div>
+                <div class="glass-card feature-card"><span class="feature-card__icon">⇄</span><h4>Transitions</h4><p>Smooth movement between slides.</p></div>
+                <div class="glass-card feature-card"><span class="feature-card__icon">🖥</span><h4>Slide Show</h4><p>Full‑screen delivery with presenter tools.</p></div>
+                <div class="glass-card feature-card"><span class="feature-card__icon">🎨</span><h4>Themes</h4><p>Consistent color & font systems per deck.</p></div>
+                <div class="glass-card feature-card"><span class="feature-card__icon">◈</span><h4>SmartArt</h4><p>Diagrams that turn text into visuals.</p></div>
+                <div class="glass-card feature-card"><span class="feature-card__icon">📊</span><h4>Charts</h4><p>Data visualized directly inside slides.</p></div>
+                <div class="glass-card feature-card"><span class="feature-card__icon">🎬</span><h4>Media</h4><p>Embedded audio, video & images.</p></div>
+                <div class="glass-card feature-card feature-card--accent"><span class="feature-card__icon">📁</span><h4>Projects</h4><p>Business pitch deck & academic seminar deck.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ACCESS PANEL — database visualization -->
+          <div class="ccc-tabs__panel" id="panel-access" role="tabpanel" aria-labelledby="tab-access" hidden>
+            <div class="access-layout">
+              <svg class="access-diagram" viewBox="0 0 560 220" aria-hidden="true">
+                <rect x="20" y="30" width="140" height="90" rx="12" class="access-diagram__table" />
+                <text x="90" y="20" text-anchor="middle" class="access-diagram__label">Students</text>
+                <rect x="230" y="10" width="140" height="90" rx="12" class="access-diagram__table" />
+                <text x="300" y="0" text-anchor="middle" class="access-diagram__label" style="transform:translateY(14px)">Courses</text>
+                <rect x="230" y="130" width="140" height="80" rx="12" class="access-diagram__table" />
+                <text x="300" y="122" text-anchor="middle" class="access-diagram__label">Attendance</text>
+                <rect x="420" y="60" width="120" height="90" rx="12" class="access-diagram__table" />
+                <text x="480" y="50" text-anchor="middle" class="access-diagram__label">Reports</text>
+                <path class="access-diagram__line" d="M160 70 C 195 60, 195 55, 230 55" />
+                <path class="access-diagram__line" d="M160 90 C 195 150, 195 165, 230 165" />
+                <path class="access-diagram__line" d="M370 60 C 400 65, 400 90, 420 95" />
+                <path class="access-diagram__line" d="M370 170 C 400 150, 400 120, 420 110" />
+              </svg>
+              <div class="feature-grid feature-grid--compact">
+                <div class="glass-card feature-card"><span class="feature-card__icon">🗄</span><h4>Database</h4><p>A structured store of related information.</p></div>
+                <div class="glass-card feature-card"><span class="feature-card__icon">▦</span><h4>Tables</h4><p>Records and fields organized by subject.</p></div>
+                <div class="glass-card feature-card"><span class="feature-card__icon">🔍</span><h4>Queries</h4><p>Asking precise questions of stored data.</p></div>
+                <div class="glass-card feature-card"><span class="feature-card__icon">🧾</span><h4>Forms</h4><p>Friendly screens for entering data.</p></div>
+                <div class="glass-card feature-card"><span class="feature-card__icon">📑</span><h4>Reports</h4><p>Polished summaries ready to print or share.</p></div>
+                <div class="glass-card feature-card"><span class="feature-card__icon">🔗</span><h4>Relationships</h4><p>Linking tables through shared keys.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- INTERNET PANEL -->
+          <div class="ccc-tabs__panel" id="panel-internet" role="tabpanel" aria-labelledby="tab-internet" hidden>
+            <div class="feature-grid">
+              <div class="glass-card feature-card"><span class="feature-card__icon">🌐</span><h4>Browser</h4><p>The window into the web — tabs, bookmarks & history.</p></div>
+              <div class="glass-card feature-card"><span class="feature-card__icon">🔎</span><h4>Search Engine</h4><p>Finding reliable information quickly.</p></div>
+              <div class="glass-card feature-card"><span class="feature-card__icon">📧</span><h4>Email</h4><p>Professional communication & etiquette.</p></div>
+              <div class="glass-card feature-card"><span class="feature-card__icon">☁</span><h4>Cloud Storage</h4><p>Access files from anywhere, safely synced.</p></div>
+              <div class="glass-card feature-card"><span class="feature-card__icon">🛡</span><h4>Safety</h4><p>Recognizing scams & protecting personal data.</p></div>
+              <div class="glass-card feature-card"><span class="feature-card__icon">🔒</span><h4>Cyber Security</h4><p>Passwords, 2FA & safe browsing habits.</p></div>
+              <div class="glass-card feature-card"><span class="feature-card__icon">⬇</span><h4>Downloads</h4><p>Getting files safely from trusted sources.</p></div>
+              <div class="glass-card feature-card"><span class="feature-card__icon">⬆</span><h4>Uploads</h4><p>Sharing files and submitting work online.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 11 — SKILLS
+    ============================================================= -->
+    <section class="skills" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Skills</p>
+          <h2 class="section-title">Tools I use to <span class="gradient-text">bring ideas to life.</span></h2>
+          <p class="section-sub">A blend of computer‑course fundamentals and modern web skills, always growing.</p>
+        </div>
+
+        <div class="skills__group reveal">
+          <h3 class="skills__group-title">Computer & Office Skills</h3>
+          <div class="skills-grid">
+            <div class="glass-card skill-card" data-skill="92"><div class="skill-card__ring"><svg viewBox="0 0 90 90"><circle cx="45" cy="45" r="38" class="skill-ring-track"/><circle cx="45" cy="45" r="38" class="skill-ring-fill"/></svg><span class="skill-card__percent">0%</span></div><h4>MS Word</h4></div>
+            <div class="glass-card skill-card" data-skill="90"><div class="skill-card__ring"><svg viewBox="0 0 90 90"><circle cx="45" cy="45" r="38" class="skill-ring-track"/><circle cx="45" cy="45" r="38" class="skill-ring-fill"/></svg><span class="skill-card__percent">0%</span></div><h4>MS Excel</h4></div>
+            <div class="glass-card skill-card" data-skill="85"><div class="skill-card__ring"><svg viewBox="0 0 90 90"><circle cx="45" cy="45" r="38" class="skill-ring-track"/><circle cx="45" cy="45" r="38" class="skill-ring-fill"/></svg><span class="skill-card__percent">0%</span></div><h4>PowerPoint</h4></div>
+            <div class="glass-card skill-card" data-skill="60"><div class="skill-card__ring"><svg viewBox="0 0 90 90"><circle cx="45" cy="45" r="38" class="skill-ring-track"/><circle cx="45" cy="45" r="38" class="skill-ring-fill"/></svg><span class="skill-card__percent">0%</span></div><h4>MS Access</h4></div>
+            <div class="glass-card skill-card" data-skill="95"><div class="skill-card__ring"><svg viewBox="0 0 90 90"><circle cx="45" cy="45" r="38" class="skill-ring-track"/><circle cx="45" cy="45" r="38" class="skill-ring-fill"/></svg><span class="skill-card__percent">0%</span></div><h4>Internet</h4></div>
+            <div class="glass-card skill-card" data-skill="78"><div class="skill-card__ring"><svg viewBox="0 0 90 90"><circle cx="45" cy="45" r="38" class="skill-ring-track"/><circle cx="45" cy="45" r="38" class="skill-ring-fill"/></svg><span class="skill-card__percent">0%</span></div><h4>Canva</h4></div>
+          </div>
+        </div>
+
+        <div class="skills__group reveal">
+          <h3 class="skills__group-title">Technical Skills</h3>
+          <div class="skill-bars">
+            <div class="skill-bar">
+              <div class="skill-bar__head"><span>HTML</span><span class="skill-bar__num" data-skill-bar="88">0%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-fill="88"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__head"><span>CSS</span><span class="skill-bar__num" data-skill-bar="84">0%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-fill="84"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__head"><span>JavaScript</span><span class="skill-bar__num" data-skill-bar="70">0%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-fill="70"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__head"><span>Git & GitHub</span><span class="skill-bar__num" data-skill-bar="65">0%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-fill="65"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 12 — SERVICES
+    ============================================================= -->
+    <section class="services" id="services">
+      <svg class="section-divider section-divider--top" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,60 C 300,10 700,100 1000,50 C 1200,20 1320,60 1440,30 L1440,0 L0,0 Z" class="divider-fill"/>
+      </svg>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Services</p>
+          <h2 class="section-title">What I can <span class="gradient-text">help you with.</span></h2>
+          <p class="section-sub">Practical, well‑presented computer work — built the same way this portfolio was.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <span class="service-card__glow"></span>
+            <span class="service-card__icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 2 4 6v6c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10V6l-8-4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+            <h3>CCC Training Support</h3>
+            <p>Guidance & practice material for Advanced CCC learners.</p>
+            <a href="#contact" class="service-card__cta">Get in touch <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <div class="service-card reveal">
+            <span class="service-card__glow"></span>
+            <span class="service-card__icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 19V5a1 1 0 0 1 1-1h9l6 6v9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+            <h3>MS Office Documents</h3>
+            <p>Clean, well‑formatted Word, Excel & PowerPoint files.</p>
+            <a href="#contact" class="service-card__cta">Get in touch <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <div class="service-card reveal">
+            <span class="service-card__glow"></span>
+            <span class="service-card__icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="8" cy="8" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M3 20c0-3.3 2.7-5.5 5-5.5s5 2.2 5 5.5M16 8h5M16 12h5M16 16h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+            <h3>Graphic Design</h3>
+            <p>Simple, tasteful visuals for posts, posters & covers.</p>
+            <a href="#contact" class="service-card__cta">Get in touch <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <div class="service-card reveal">
+            <span class="service-card__glow"></span>
+            <span class="service-card__icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+            <h3>Presentation Design</h3>
+            <p>Slide decks that present ideas clearly and confidently.</p>
+            <a href="#contact" class="service-card__cta">Get in touch <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <div class="service-card reveal">
+            <span class="service-card__glow"></span>
+            <span class="service-card__icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <h3>Excel Dashboards</h3>
+            <p>Organized spreadsheets with formulas, charts & summaries.</p>
+            <a href="#contact" class="service-card__cta">Get in touch <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <div class="service-card reveal">
+            <span class="service-card__glow"></span>
+            <span class="service-card__icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="8.5" r="1.5" fill="currentColor"/><path d="M21 15l-5-5-9 9" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+            <h3>Canva Design</h3>
+            <p>Quick, on‑brand templates for social media & documents.</p>
+            <a href="#contact" class="service-card__cta">Get in touch <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <div class="service-card reveal">
+            <span class="service-card__glow"></span>
+            <span class="service-card__icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 20c0-3.9 3.1-6 7-6s7 2.1 7 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+            <h3>Portfolio Design</h3>
+            <p>Personal websites that present real skills honestly.</p>
+            <a href="#contact" class="service-card__cta">Get in touch <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 13 — PROJECTS
+    ============================================================= -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Projects</p>
+          <h2 class="section-title">Real work, <span class="gradient-text">not dummy examples.</span></h2>
+          <p class="section-sub">A sample of the CCC, Excel, PowerPoint, Word and personal work behind this portfolio.</p>
+        </div>
+
+        <div class="projects__filters reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-chip is-active" data-filter="all" type="button">All</button>
+          <button class="filter-chip" data-filter="ccc" type="button">CCC</button>
+          <button class="filter-chip" data-filter="excel" type="button">Excel</button>
+          <button class="filter-chip" data-filter="ppt" type="button">PowerPoint</button>
+          <button class="filter-chip" data-filter="word" type="button">Word</button>
+          <button class="filter-chip" data-filter="personal" type="button">Personal</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+
+          <article class="project-card reveal" data-category="excel"
+            data-title="Employee Salary Calculator"
+            data-desc="A spreadsheet that calculates basic pay, allowances and deductions automatically using nested IF and ROUND formulas."
+            data-tech="MS Excel, IF(), ROUND(), Conditional Formatting"
+            data-outcome="Learned to structure multi-column formulas and validate results against manual calculations.">
+            <div class="project-card__media"><span>Excel Project</span></div>
+            <div class="project-card__body">
+              <span class="project-card__tag">Excel</span>
+              <h3>Employee Salary Calculator</h3>
+              <p>Automated payroll sheet with formula‑driven calculations.</p>
+              <button class="project-card__view" type="button">View Details</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="excel"
+            data-title="Student Attendance System"
+            data-desc="Tracks daily attendance across a full semester and calculates attendance percentage per student using COUNT and COUNTA."
+            data-tech="MS Excel, COUNT(), COUNTA(), Charts"
+            data-outcome="Practiced organizing large, repetitive data sets cleanly.">
+            <div class="project-card__media"><span>Excel Project</span></div>
+            <div class="project-card__body">
+              <span class="project-card__tag">Excel</span>
+              <h3>Student Attendance System</h3>
+              <p>Semester‑long attendance tracker with automatic percentages.</p>
+              <button class="project-card__view" type="button">View Details</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ppt"
+            data-title="Business Pitch Deck"
+            data-desc="A 12-slide investor pitch presentation using a consistent theme, SmartArt diagrams and animated transitions."
+            data-tech="PowerPoint, SmartArt, Transitions, Charts"
+            data-outcome="Learned to balance visual storytelling with concise messaging.">
+            <div class="project-card__media"><span>PPT Project</span></div>
+            <div class="project-card__body">
+              <span class="project-card__tag">PowerPoint</span>
+              <h3>Business Pitch Deck</h3>
+              <p>A polished, animated investor‑style presentation.</p>
+              <button class="project-card__view" type="button">View Details</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="word"
+            data-title="Professional Resume Template"
+            data-desc="A clean, ATS-friendly resume built with structured formatting, tables for layout, and consistent typography."
+            data-tech="MS Word, Tables, Styles, Page Layout"
+            data-outcome="Understood how formatting choices affect readability and professionalism.">
+            <div class="project-card__media"><span>Word Project</span></div>
+            <div class="project-card__body">
+              <span class="project-card__tag">Word</span>
+              <h3>Professional Resume Template</h3>
+              <p>A structured, ATS‑friendly resume layout.</p>
+              <button class="project-card__view" type="button">View Details</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ccc"
+            data-title="Advanced CCC Practice Portfolio"
+            data-desc="A structured record of practice exercises completed across every Advanced CCC module, from fundamentals to AI."
+            data-tech="Word, Excel, PowerPoint, Internet"
+            data-outcome="Built consistent study habits and a portfolio of proof-of-skill work.">
+            <div class="project-card__media"><span>CCC Project</span></div>
+            <div class="project-card__body">
+              <span class="project-card__tag">CCC</span>
+              <h3>Advanced CCC Practice Portfolio</h3>
+              <p>Documented practice work across every CCC module.</p>
+              <button class="project-card__view" type="button">View Details</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="personal"
+            data-title="Personal Portfolio Website"
+            data-desc="This website — a fully responsive, animated portfolio built with semantic HTML, custom CSS and vanilla JavaScript."
+            data-tech="HTML5, CSS3, JavaScript"
+            data-outcome="Learned component thinking, animation timing and accessible, responsive layout.">
+            <div class="project-card__media"><span>Personal Project</span></div>
+            <div class="project-card__body">
+              <span class="project-card__tag">Personal</span>
+              <h3>Personal Portfolio Website</h3>
+              <p>The responsive, animated site you're using right now.</p>
+              <button class="project-card__view" type="button">View Details</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 14 — CERTIFICATES
+    ============================================================= -->
+    <section class="certificates" id="certificates">
+      <svg class="section-divider section-divider--top" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,30 C 260,90 500,10 760,50 C 1020,90 1240,20 1440,60 L1440,0 L0,0 Z" class="divider-fill divider-fill--alt"/>
+      </svg>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Certificates</p>
+          <h2 class="section-title">Verified <span class="gradient-text">learning milestones.</span></h2>
+          <p class="section-sub">Each certificate links back to real, completed coursework.</p>
+        </div>
+
+        <div class="certificates-grid" id="certificatesGrid">
+          <div class="certificate-card reveal"
+            data-title="Advanced CCC Certification"
+            data-issuer="Government Recognized CCC Program"
+            data-date="March 2026"
+            data-id="CCC-2026-04471"
+            data-skills="Computer Fundamentals, Windows, Internet, MS Office">
+            <div class="certificate-card__preview"><span>Certificate Preview</span></div>
+            <div class="certificate-card__body">
+              <h3>Advanced CCC Certification</h3>
+              <span class="certificate-card__date">Issued March 2026</span>
+              <span class="badge badge--done certificate-card__verified">✓ Verified</span>
+            </div>
+          </div>
+
+          <div class="certificate-card reveal"
+            data-title="MS Excel Proficiency"
+            data-issuer="Advanced CCC Training Center"
+            data-date="January 2026"
+            data-id="EXL-2026-01822"
+            data-skills="Formulas, Charts, Dashboards, Data Tools">
+            <div class="certificate-card__preview"><span>Certificate Preview</span></div>
+            <div class="certificate-card__body">
+              <h3>MS Excel Proficiency</h3>
+              <span class="certificate-card__date">Issued January 2026</span>
+              <span class="badge badge--done certificate-card__verified">✓ Verified</span>
+            </div>
+          </div>
+
+          <div class="certificate-card reveal"
+            data-title="MS PowerPoint Design"
+            data-issuer="Advanced CCC Training Center"
+            data-date="February 2026"
+            data-id="PPT-2026-00937"
+            data-skills="Slide Design, Animation, SmartArt, Delivery">
+            <div class="certificate-card__preview"><span>Certificate Preview</span></div>
+            <div class="certificate-card__body">
+              <h3>MS PowerPoint Design</h3>
+              <span class="certificate-card__date">Issued February 2026</span>
+              <span class="badge badge--done certificate-card__verified">✓ Verified</span>
+            </div>
+          </div>
+
+          <div class="certificate-card reveal"
+            data-title="Cyber Security Awareness"
+            data-issuer="Digital Safety Foundation"
+            data-date="April 2026"
+            data-id="CYB-2026-00214"
+            data-skills="Safe Browsing, Phishing Awareness, 2FA, Privacy">
+            <div class="certificate-card__preview"><span>Certificate Preview</span></div>
+            <div class="certificate-card__body">
+              <h3>Cyber Security Awareness</h3>
+              <span class="certificate-card__date">Issued April 2026</span>
+              <span class="badge badge--done certificate-card__verified">✓ Verified</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 15 — PHOTO GALLERY (Pinterest-style masonry)
+    ============================================================= -->
+    <section class="gallery" id="gallery">
+      <svg class="section-divider section-divider--top" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,40 C 240,100 480,0 720,30 C 960,60 1200,10 1440,50 L1440,0 L0,0 Z" class="divider-fill"/>
+      </svg>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Gallery</p>
+          <h2 class="section-title">Moments from the <span class="gradient-text">learning journey.</span></h2>
+          <p class="section-sub">Workshops, practice sessions and behind‑the‑scenes snapshots.</p>
+        </div>
+
+        <div class="gallery__filters reveal" role="tablist" aria-label="Filter gallery by category">
+          <button class="filter-chip is-active" data-gallery-filter="all" type="button">All</button>
+          <button class="filter-chip" data-gallery-filter="classroom" type="button">Classroom</button>
+          <button class="filter-chip" data-gallery-filter="events" type="button">Events</button>
+          <button class="filter-chip" data-gallery-filter="workspace" type="button">Workspace</button>
+        </div>
+
+        <div class="masonry" id="masonryGrid">
+          <figure class="masonry__item reveal masonry__item--tall" data-gallery-category="classroom">
+            <div class="masonry__media"><span>Classroom Session</span></div>
+            <figcaption>CCC Practical Lab</figcaption>
+          </figure>
+          <figure class="masonry__item reveal" data-gallery-category="workspace">
+            <div class="masonry__media"><span>Excel Practice</span></div>
+            <figcaption>Building the Salary Sheet</figcaption>
+          </figure>
+          <figure class="masonry__item reveal masonry__item--tall" data-gallery-category="events">
+            <div class="masonry__media"><span>Certificate Day</span></div>
+            <figcaption>Advanced CCC Completion</figcaption>
+          </figure>
+          <figure class="masonry__item reveal" data-gallery-category="workspace">
+            <div class="masonry__media"><span>Design Desk</span></div>
+            <figcaption>Designing this Portfolio</figcaption>
+          </figure>
+          <figure class="masonry__item reveal masonry__item--tall" data-gallery-category="classroom">
+            <div class="masonry__media"><span>Group Practice</span></div>
+            <figcaption>PowerPoint Workshop</figcaption>
+          </figure>
+          <figure class="masonry__item reveal" data-gallery-category="events">
+            <div class="masonry__media"><span>Presentation Day</span></div>
+            <figcaption>Presenting the Final Project</figcaption>
+          </figure>
+          <figure class="masonry__item reveal masonry__item--tall" data-gallery-category="workspace">
+            <div class="masonry__media"><span>Late Night Coding</span></div>
+            <figcaption>Writing the First Line of CSS</figcaption>
+          </figure>
+          <figure class="masonry__item reveal" data-gallery-category="classroom">
+            <div class="masonry__media"><span>Typing Practice</span></div>
+            <figcaption>Speed & Accuracy Drills</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 16 — LEARNING TIMELINE (full journey)
+    ============================================================= -->
+    <section class="journey" id="journey">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">The Journey</p>
+          <h2 class="section-title">From first click <span class="gradient-text">to this website.</span></h2>
+          <p class="section-sub">Every module, in order, building toward this portfolio.</p>
+        </div>
+
+        <ol class="journey-timeline">
+          <li class="journey-timeline__item reveal">
+            <div class="journey-timeline__dot"></div>
+            <div class="glass-card journey-timeline__card">
+              <h3>Computer Fundamentals & Windows</h3>
+              <p>Learned hardware, software and everyday file management.</p>
+            </div>
+          </li>
+          <li class="journey-timeline__item reveal">
+            <div class="journey-timeline__dot"></div>
+            <div class="glass-card journey-timeline__card">
+              <h3>Internet & Digital Safety</h3>
+              <p>Safe browsing, email etiquette and cyber security basics.</p>
+            </div>
+          </li>
+          <li class="journey-timeline__item reveal">
+            <div class="journey-timeline__dot"></div>
+            <div class="glass-card journey-timeline__card">
+              <h3>MS Word</h3>
+              <p>Formatting, tables, mail merge and page layout.</p>
+            </div>
+          </li>
+          <li class="journey-timeline__item reveal">
+            <div class="journey-timeline__dot"></div>
+            <div class="glass-card journey-timeline__card">
+              <h3>Advanced Excel</h3>
+              <p>Formulas, dashboards and data‑driven spreadsheets.</p>
+            </div>
+          </li>
+          <li class="journey-timeline__item reveal">
+            <div class="journey-timeline__dot"></div>
+            <div class="glass-card journey-timeline__card">
+              <h3>PowerPoint</h3>
+              <p>Slide design, animation and confident presentation.</p>
+            </div>
+          </li>
+          <li class="journey-timeline__item reveal">
+            <div class="journey-timeline__dot"></div>
+            <div class="glass-card journey-timeline__card">
+              <h3>MS Access</h3>
+              <p>Databases, tables, queries and relationships.</p>
+            </div>
+          </li>
+          <li class="journey-timeline__item reveal">
+            <div class="journey-timeline__dot"></div>
+            <div class="glass-card journey-timeline__card">
+              <h3>HTML, CSS & JavaScript</h3>
+              <p>Learned to build real, interactive web pages from scratch.</p>
+            </div>
+          </li>
+          <li class="journey-timeline__item reveal">
+            <div class="journey-timeline__dot"></div>
+            <div class="glass-card journey-timeline__card">
+              <h3>Portfolio Development</h3>
+              <p>Combined every skill into this handcrafted portfolio site.</p>
+            </div>
+          </li>
+          <li class="journey-timeline__item journey-timeline__item--future reveal">
+            <div class="journey-timeline__dot journey-timeline__dot--future"></div>
+            <div class="glass-card journey-timeline__card">
+              <h3>Future Goals</h3>
+              <p>Deepen AI, cloud and programming skills toward a full IT career.</p>
+              <span class="badge badge--progress">Upcoming</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 17 — ACHIEVEMENTS
+    ============================================================= -->
+    <section class="achievements" id="achievements">
+      <svg class="section-divider section-divider--top" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,50 C 240,0 480,90 720,60 C 960,30 1200,80 1440,40 L1440,0 L0,0 Z" class="divider-fill divider-fill--alt"/>
+      </svg>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Achievements</p>
+          <h2 class="section-title">Progress worth <span class="gradient-text">celebrating.</span></h2>
+        </div>
+
+        <div class="achievements-grid">
+          <div class="achievement-badge achievement-badge--gold reveal">
+            <span class="achievement-badge__icon">🏅</span>
+            <span class="achievement-badge__num" data-count="8">0</span>
+            <span class="achievement-badge__label">Certificates Earned</span>
+          </div>
+          <div class="achievement-badge achievement-badge--silver reveal">
+            <span class="achievement-badge__icon">🥈</span>
+            <span class="achievement-badge__num" data-count="12">0</span>
+            <span class="achievement-badge__label">Projects Completed</span>
+          </div>
+          <div class="achievement-badge achievement-badge--bronze reveal">
+            <span class="achievement-badge__icon">🥉</span>
+            <span class="achievement-badge__num" data-count="16">0</span>
+            <span class="achievement-badge__label">Skills Practiced</span>
+          </div>
+          <div class="achievement-badge achievement-badge--gold reveal">
+            <span class="achievement-badge__icon">⏱</span>
+            <span class="achievement-badge__num" data-count="140">0</span>
+            <span class="achievement-badge__label">Learning Hours</span>
+          </div>
+          <div class="achievement-badge achievement-badge--silver reveal">
+            <span class="achievement-badge__icon">✅</span>
+            <span class="achievement-badge__num" data-count="100">0</span>
+            <span class="achievement-badge__label">% Portfolio Complete</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 21 — TESTIMONIALS
+    ============================================================= -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Testimonials</p>
+          <h2 class="section-title">Kind words from <span class="gradient-text">teachers & peers.</span></h2>
+        </div>
+
+        <div class="testimonial-slider reveal" id="testimonialSlider">
+          <div class="testimonial-track" id="testimonialTrack">
+            <div class="glass-card testimonial-card">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-card__quote">Dhruvi consistently submitted the most organized Excel dashboards in the batch — genuinely practical, real‑world work.</p>
+              <div class="testimonial-card__person">
+                <span class="testimonial-card__avatar">RP</span>
+                <div>
+                  <strong>Ramesh Patel</strong>
+                  <span>CCC Faculty</span>
+                </div>
+              </div>
+            </div>
+            <div class="glass-card testimonial-card">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-card__quote">Her presentations were always clean, confident and well‑structured. A natural at explaining technical ideas simply.</p>
+              <div class="testimonial-card__person">
+                <span class="testimonial-card__avatar">SJ</span>
+                <div>
+                  <strong>Sonal Joshi</strong>
+                  <span>Classmate</span>
+                </div>
+              </div>
+            </div>
+            <div class="glass-card testimonial-card">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-card__quote">This portfolio itself is proof of how far she's come — from typing basics to building an animated website end‑to‑end.</p>
+              <div class="testimonial-card__person">
+                <span class="testimonial-card__avatar">AK</span>
+                <div>
+                  <strong>Amit Kumar</strong>
+                  <span>CCC Coordinator</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-controls">
+            <button class="icon-btn testimonial-controls__btn" id="testimonialPrev" type="button" aria-label="Previous testimonial">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="testimonial-dots" id="testimonialDots"></div>
+            <button class="icon-btn testimonial-controls__btn" id="testimonialNext" type="button" aria-label="Next testimonial">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 22 — FAQ
+    ============================================================= -->
+    <section class="faq" id="faq">
+      <div class="container container--narrow">
+        <div class="section-head reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2 class="section-title">Questions, <span class="gradient-text">answered.</span></h2>
+        </div>
+
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion__item reveal">
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              <span>What is Advanced CCC?</span>
+              <svg class="accordion__chevron" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="accordion__panel">
+              <p>Advanced CCC (Course on Computer Concepts) is a government‑recognized program covering computer fundamentals, MS Office, the Internet and digital literacy skills.</p>
+            </div>
+          </div>
+          <div class="accordion__item reveal">
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              <span>Did you build this website yourself?</span>
+              <svg class="accordion__chevron" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="accordion__panel">
+              <p>Yes — every section here was hand‑built with semantic HTML, custom CSS and vanilla JavaScript, no page builders or templates.</p>
+            </div>
+          </div>
+          <div class="accordion__item reveal">
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              <span>Are the certificates verifiable?</span>
+              <svg class="accordion__chevron" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="accordion__panel">
+              <p>Each certificate card lists an issuing body, issue date and certificate ID that can be cross‑checked with the issuing institution.</p>
+            </div>
+          </div>
+          <div class="accordion__item reveal">
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              <span>What tools are you learning next?</span>
+              <svg class="accordion__chevron" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="accordion__panel">
+              <p>I'm currently deepening my knowledge of cloud computing, AI tools and front‑end development beyond the CCC syllabus.</p>
+            </div>
+          </div>
+          <div class="accordion__item reveal">
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              <span>How can I contact you for work?</span>
+              <svg class="accordion__chevron" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="accordion__panel">
+              <p>Use the contact form below, or reach out directly through email, phone or any of the social links in the footer.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 23 — CONTACT
+    ============================================================= -->
+    <section class="contact" id="contact">
+      <svg class="section-divider section-divider--top" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,30 C 260,90 500,10 760,50 C 1020,90 1240,20 1440,60 L1440,0 L0,0 Z" class="divider-fill"/>
+      </svg>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title">Let's build something <span class="gradient-text">worth showing.</span></h2>
+          <p class="section-sub">Have a question, an opportunity, or just want to say hello? I'd love to hear from you.</p>
+        </div>
+
+        <div class="contact__grid">
+          <div class="glass-card contact__info reveal">
+            <div class="contact__info-item">
+              <span class="contact__info-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 6l9 7 9-7M4 4h16a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+              <div><strong>Email</strong><span>dhruvi.bhanderi@example.com</span></div>
+            </div>
+            <div class="contact__info-item">
+              <span class="contact__info-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+              <div><strong>Phone</strong><span>+91 98765 43210</span></div>
+            </div>
+            <div class="contact__info-item">
+              <span class="contact__info-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg></span>
+              <div><strong>Location</strong><span>Surat, Gujarat, India</span></div>
+            </div>
+            <div class="contact__socials">
+              <a href="https://www.linkedin.com/in/dhruvi-bhanderi-082822414/" class="social-icon" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5.001 2.5 2.5 0 0 1 0-5.001ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21h-4V9Z" fill="currentColor"/></svg></a>
+              <a href="https://github.com/dhruvi1142/my-Portfolio" class="social-icon" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.1.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.93 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.9-1.3 2.75-1.02 2.75-1.02.55 1.37.2 2.4.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.83-2.34 4.68-4.57 4.92.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" fill="currentColor"/></svg></a>
+              <a href="https://wa.me/919327454176" class="social-icon" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M17.6 6.3A8.5 8.5 0 0 0 4.3 16.4L3 21l4.7-1.2a8.5 8.5 0 0 0 12.1-7.3 8.4 8.4 0 0 0-2.2-6.2Zm-5.6 13a7 7 0 0 1-3.6-1l-.26-.15-2.7.7.72-2.6-.17-.27a7 7 0 1 1 6.01 3.32Zm3.8-5.2c-.2-.1-1.2-.6-1.4-.67-.19-.07-.33-.1-.46.1-.14.2-.53.66-.65.8-.12.14-.24.15-.44.05-.2-.1-.86-.32-1.63-1-.6-.55-1-1.22-1.13-1.42-.12-.2-.01-.32.09-.42.1-.1.2-.24.3-.36.1-.12.13-.2.2-.34.07-.14.03-.27-.02-.37-.05-.1-.46-1.1-.63-1.5-.16-.4-.33-.34-.46-.35h-.4c-.13 0-.35.05-.53.25-.19.2-.7.68-.7 1.66s.72 1.93.82 2.06c.1.14 1.4 2.15 3.42 3 .48.21.85.33 1.14.42.48.15.92.13 1.26.08.39-.06 1.2-.49 1.37-.96.17-.47.17-.87.12-.96-.05-.09-.18-.14-.38-.24Z" fill="currentColor"/></svg></a>
+            </div>
+          </div>
+
+          <form class="glass-card contact__form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <input type="text" id="contactName" name="name" placeholder=" " required minlength="2" />
+                <label for="contactName">Your Name</label>
+                <span class="form-field__error" id="errorName"></span>
+              </div>
+              <div class="form-field">
+                <input type="email" id="contactEmail" name="email" placeholder=" " required />
+                <label for="contactEmail">Your Email</label>
+                <span class="form-field__error" id="errorEmail"></span>
+              </div>
+            </div>
+            <div class="form-field">
+              <input type="text" id="contactSubject" name="subject" placeholder=" " required minlength="3" />
+              <label for="contactSubject">Subject</label>
+              <span class="form-field__error" id="errorSubject"></span>
+            </div>
+            <div class="form-field">
+              <textarea id="contactMessage" name="message" rows="5" placeholder=" " required minlength="10"></textarea>
+              <label for="contactMessage">Message</label>
+              <span class="form-field__error" id="errorMessage"></span>
+            </div>
+            <button type="submit" class="btn btn--primary contact__submit">
+              <span id="submitLabel">Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <p class="contact__success" id="contactSuccess" role="status" hidden>✓ Message sent! I'll get back to you soon.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================= -->
+  <footer class="footer">
+    <svg class="section-divider section-divider--top" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,50 C 240,0 480,90 720,60 C 960,30 1200,80 1440,40 L1440,0 L0,0 Z" class="divider-fill divider-fill--alt"/>
+    </svg>
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#hero" class="navbar__logo">
+          <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+            <circle cx="18" cy="18" r="17" class="logo-ring" />
+            <text x="18" y="23" text-anchor="middle" class="logo-text">DB</text>
+          </svg>
+          <span class="navbar__logo-text">Dhruvi<em>.</em></span>
+        </a>
+        <p class="footer__tagline">Advanced CCC student building real, practical computer skills — one project at a time.</p>
+        <div class="footer__socials">
+          <a href="https://www.linkedin.com/in/dhruvi-bhanderi-082822414/" class="social-icon" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5.001 2.5 2.5 0 0 1 0-5.001ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21h-4V9Z" fill="currentColor"/></svg></a>
+          <a href="https://github.com/dhruvi1142/my-Portfolio" class="social-icon" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.1.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.93 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.9-1.3 2.75-1.02 2.75-1.02.55 1.37.2 2.4.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.83-2.34 4.68-4.57 4.92.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" fill="currentColor"/></svg></a>
+          <a href="https://wa.me/919327454176" class="social-icon" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M17.6 6.3A8.5 8.5 0 0 0 4.3 16.4L3 21l4.7-1.2a8.5 8.5 0 0 0 12.1-7.3 8.4 8.4 0 0 0-2.2-6.2Zm-5.6 13a7 7 0 0 1-3.6-1l-.26-.15-2.7.7.72-2.6-.17-.27a7 7 0 1 1 6.01 3.32Zm3.8-5.2c-.2-.1-1.2-.6-1.4-.67-.19-.07-.33-.1-.46.1-.14.2-.53.66-.65.8-.12.14-.24.15-.44.05-.2-.1-.86-.32-1.63-1-.6-.55-1-1.22-1.13-1.42-.12-.2-.01-.32.09-.42.1-.1.2-.24.3-.36.1-.12.13-.2.2-.34.07-.14.03-.27-.02-.37-.05-.1-.46-1.1-.63-1.5-.16-.4-.33-.34-.46-.35h-.4c-.13 0-.35.05-.53.25-.19.2-.7.68-.7 1.66s.72 1.93.82 2.06c.1.14 1.4 2.15 3.42 3 .48.21.85.33 1.14.42.48.15.92.13 1.26.08.39-.06 1.2-.49 1.37-.96.17-.47.17-.87.12-.96-.05-.09-.18-.14-.38-.24Z" fill="currentColor"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Navigation</h4>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#ccc">Advanced CCC</a>
+        <a href="#projects">Projects</a>
+      </div>
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <a href="#certificates">Certificates</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer__col">
+        <h4>Newsletter</h4>
+        <p class="footer__newsletter-text">Occasional updates on new projects and certificates.</p>
+        <form class="footer__newsletter" id="newsletterForm">
+          <input type="email" placeholder="Your email" required aria-label="Email for newsletter" />
+          <button type="submit" aria-label="Subscribe">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span id="footerYear">2026</span> Dhruvi Bhanderi. All rights reserved.</p>
+      <p class="footer__credit">Handcrafted with HTML, CSS &amp; JavaScript.</p>
+    </div>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </footer>
+
+  <!-- ================= LIGHTBOX (Gallery) ================= -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image preview">
+    <div class="modal__backdrop" data-lightbox-close></div>
+    <button class="modal__close lightbox__close" type="button" data-lightbox-close aria-label="Close preview">&times;</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" type="button" aria-label="Previous image">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="lightbox__content">
+      <div class="lightbox__media" id="lightboxMedia">Preview</div>
+      <p class="lightbox__caption" id="lightboxCaption"></p>
+    </div>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" type="button" aria-label="Next image">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+
+  <!-- ================= CUSTOM CURSOR (desktop only, see cursor.js) ================= -->
+  <div class="custom-cursor" id="customCursor" aria-hidden="true">
+    <div class="custom-cursor__dot"></div>
+    <div class="custom-cursor__ring"></div>
+  </div>
+
+  <!-- ================= MODAL: Project Details ================= -->
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__panel glass-card">
+      <button class="modal__close" type="button" data-modal-close aria-label="Close project details">&times;</button>
+      <span class="project-card__tag" id="projectModalTag">Category</span>
+      <h3 id="projectModalTitle">Project Title</h3>
+      <p id="projectModalDesc">Project description.</p>
+      <p class="modal__meta"><strong>Technologies:</strong> <span id="projectModalTech"></span></p>
+      <p class="modal__meta"><strong>Learning Outcome:</strong> <span id="projectModalOutcome"></span></p>
+      <div class="modal__actions">
+        <a href="#" class="btn btn--primary" id="projectModalPreview">Live Preview</a>
+        <a href="#" class="btn btn--outline">Source (Private)</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: Certificate Preview ================= -->
+  <div class="modal" id="certificateModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__panel glass-card modal__panel--certificate">
+      <button class="modal__close" type="button" data-modal-close aria-label="Close certificate preview">&times;</button>
+      <div class="modal__cert-preview"><span>Certificate Preview</span></div>
+      <h3 id="certModalTitle">Certificate Title</h3>
+      <p class="modal__meta"><strong>Issued by:</strong> <span id="certModalIssuer"></span></p>
+      <p class="modal__meta"><strong>Date:</strong> <span id="certModalDate"></span></p>
+      <p class="modal__meta"><strong>Certificate ID:</strong> <span id="certModalId"></span></p>
+      <p class="modal__meta"><strong>Skills:</strong> <span id="certModalSkills"></span></p>
+    </div>
+  </div>
+
+  <!-- ================= TOAST CONTAINER ================= -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ================= JAVASCRIPT (loaded in order, no ES modules — safe for direct file:// use) ================= -->
+  <script src="js/storage.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/loader.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/scroll.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/counter.js"></script>
+  <script src="js/toast.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/tabs.js"></script>
+  <script src="js/skills.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/certificate.js"></script>
+  <script src="js/animation.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/testimonials.js"></script>
+  <script src="js/faq.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
